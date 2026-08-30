@@ -1,0 +1,25 @@
+[package]
+name = "kingdee"
+version = "0.1.0"
+edition = "2024"
+description = "金蝶云星空 K3Cloud WebAPI Rust SDK"
+repository = "https://github.com/ssdfcc/kingdee-rust"
+documentation = "https://docs.rs/kingdee"
+readme = "README.md"
+license = "MIT"
+keywords = ["kingdee", "k3cloud", "sdk", "erp"]
+categories = ["api-bindings", "web-programming"]
+
+[dependencies]
+async-trait = "0.1"
+base64 = "0.22"
+reqwest = { version = "0.12", default-features = false, features = ["json", "charset", "http2", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+
+[dev-dependencies]
+dotenvy = "0.15"
+tokio = { version = "1", features = ["full"] }
